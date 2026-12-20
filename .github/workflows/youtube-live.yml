@@ -1,0 +1,50 @@
+name: Update YouTube live stream
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "Find a current live stream, set a known video ID, or clear it"
+        type: choice
+        options:
+          - lookup
+          - manual
+          - clear
+        default: lookup
+      video_id:
+        description: "11-character YouTube video ID (manual mode only)"
+        required: false
+        type: string
+  schedule:
+    - cron: '7,27,47 * * * *'
+permissions:
+  contents: write
+concurrency:
+  group: voydwolf-live-update
+  cancel-in-progress: false
+jobs:
+  update:
+    # Opt in only once the repository owner has created the API key secret.
+    if: github.event_name == 'workflow_dispatch' || vars.YOUTUBE_AUTO_LIVE == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Resolve live video
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          MODE: ${{ inputs.mode || 'lookup' }}
+          VIDEO_ID: ${{ inputs.video_id }}
+        run: python3 scripts/update-youtube-live.py
+      - name: Publish video ID only if changed
+        run: |
+          git add youtube-live.json
+          if git diff --cached --quiet; then
+            echo "No change needed."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update YouTube live video ID"
+          git push origin HEAD:main
