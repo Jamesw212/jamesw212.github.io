@@ -25,7 +25,8 @@ const brandPhrases = [
   "Late Night with the Pack",
   "Single Dad Gamer Mode",
   "Spacewolf Adventures",
-  "Good Vibes and Gaming Chaos"
+  "Good Vibes and Gaming Chaos",
+  "No Fixed Port, No Final Frontier"
 ];
 
 const titleBanks = {
@@ -188,7 +189,7 @@ function generateDescription(game, goal, vibe) {
     random: "Expect gaming, laughs, progress, and good vibes with the pack."
   };
 
-  return `Welcome to Jamesw212 Gaming!
+  return `Welcome to VoydWolf Crew — Jamesw212 Gaming!
 
 Tonight we’re playing ${game}. ${goalText}
 
@@ -206,6 +207,7 @@ function generateHashtags(game) {
 
   const brandTags = [
     "#Jamesw212Gaming",
+    "#VoydWolfCrew",
     "#DadByDayGamerByNight",
     "#Spacewolf",
     "#GamingCommunity"
@@ -277,3 +279,30 @@ function clearStreamTool() {
 window.generateStreamPackage = generateStreamPackage;
 window.clearStreamTool = clearStreamTool;
 window.copyTextFromElement = copyTextFromElement;
+
+
+
+// Add the exact public profile URL and generated image URL from Exophase here.
+// No guessed gamer identity or demo statistics.
+const exophase = { profileUrl: "", cardImageUrl: "" };
+document.querySelectorAll("[data-exophase-card]").forEach(container => {
+  if (!exophase.profileUrl) {
+    container.textContent = "Gamer card setup pending.";
+    return;
+  }
+  const link = document.createElement("a");
+  link.href = exophase.profileUrl;
+  link.target = "_blank";
+  link.rel = "noopener noreferrer";
+  link.className = "btn btn-secondary";
+  link.textContent = "View full Exophase profile";
+  if (exophase.cardImageUrl) {
+    const image = document.createElement("img");
+    image.src = exophase.cardImageUrl;
+    image.alt = "Jamesw212 gaming achievements and recent activity";
+    image.loading = "lazy";
+    image.addEventListener("error", () => image.remove());
+    container.appendChild(image);
+  }
+  container.appendChild(link);
+});

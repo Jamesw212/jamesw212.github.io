@@ -687,3 +687,100 @@ p {
   gap: 0.9rem;
   margin-top: 1.8rem;
 }
+
+
+/* VoydWolf Crew command deck */
+:root {
+  --bg: #080D19;
+  --bg-soft: #15294F;
+  --panel: rgba(14,14,30,.92);
+  --panel-strong: #10101f;
+  --text: #f5f0ff;
+  --muted: #B7CEEF;
+  --purple: #7866BA;
+  --purple-2: #9D00FF;
+  --cyan: #cbb7ff;
+  --line: rgba(120,102,186,.48);
+  --shadow: 0 12px 40px rgba(4,2,10,.45);
+}
+body {
+  background: radial-gradient(ellipse at 70% 8%,#210B38 0%,transparent 46%), linear-gradient(160deg,#080D19,#050610 65%,#15294F 155%);
+}
+.site-header {
+  padding: .85rem clamp(1rem,3vw,3rem);
+  background: rgba(8,13,25,.94);
+}
+.brand { flex-shrink: 0; }
+.brand-mark,.compass-mark,.digital-card-logo {
+  filter: invert(1) drop-shadow(0 0 8px #a020f0);
+  mix-blend-mode: screen;
+  border-radius: 0;
+  box-shadow: none;
+  object-fit: contain;
+}
+.brand-text { text-transform: uppercase;font-size: 1rem;letter-spacing: .09em; }
+.brand-text strong { color: #c0a7ff; }
+.site-nav { gap: .1rem; }
+.site-nav a { padding: .55rem .65rem; font-size: .85rem; }
+.site-nav a:hover,.site-nav a:focus { border-color: var(--line);background: #210B38;box-shadow: none; }
+.hero-section {
+  min-height: clamp(480px,56.25vw,760px);
+  display: grid; place-items: center; position: relative;
+  background: linear-gradient(180deg, rgba(8,13,25,.08),rgba(8,13,25,.12) 68%,#080D19 100%),url("images/voydwolf-bridge.webp") center / cover no-repeat;
+  padding: 2.4rem 1rem clamp(7.5rem,18vw,14rem);
+}
+.hero-copy { margin:0; width: min(100%,900px); text-shadow: 0 2px 20px #06020d; }
+.hero-emblem { width: clamp(92px,12vw,150px); height:auto; margin: 0 auto 1rem; }
+.hero-copy h1 { font-size: clamp(2.6rem,7.1vw,6rem); letter-spacing:.04em; line-height:.98; }
+.hero-copy h1 span { background: linear-gradient(90deg,#f4c1ff,#a45eff);background-clip:text; -webkit-background-clip:text; }
+.hero-copy p:not(.eyebrow) { max-width: 680px; margin: .65rem auto 0; }
+.hero-copy .hero-motto { color: #e9d8ff; text-transform: uppercase; letter-spacing: .18em;font-weight: 700;font-size: clamp(.68rem,1.5vw,.95rem); }
+.hero-copy .hero-tagline { color:white;font-weight:700; }
+.hero-copy .button-row { margin-top: 1.35rem; }
+.btn { border-radius: 6px; min-height:44px; }
+.btn-primary { background: linear-gradient(120deg,#6933b8,#8532d0);color: white; }
+.btn-secondary { color: #e4d8ff;border-color:#7866BA;background:#1c1232;box-shadow:none; }
+.quick-deck { max-width: 1250px;margin: -1.2rem auto 0;position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.85rem;padding:0 1.5rem; }
+.quick-deck a { display:grid;gap:.5rem;padding: 1.1rem 1.25rem;text-decoration:none;border:1px solid var(--line);border-top:2px solid #9D00FF;background:linear-gradient(135deg,#21152e,#101426);border-radius:5px; }
+.quick-deck a:hover,.quick-deck a:focus-visible { border-color:#c09bff;background:#25173b; }
+.quick-deck span { color:#b6a0f6;text-transform:uppercase;font-size:.72rem;letter-spacing:.13em; }
+.quick-deck strong { line-height:1.35;font-size:.98rem; }
+.section-pad:not(.hero-section) { padding:clamp(2.5rem,5vw,4.7rem) clamp(1rem,5vw,5rem); }
+section[id] { scroll-margin-top:100px; }
+.panel,.mini-card,.embed-card,.glow-card { border-radius: 8px; }
+.mini-card { border-top:2px solid #7866BA; }
+h2 { font-size: clamp(1.9rem,4vw,3rem); }
+.eyebrow { color:#c5adff; }
+.profile-panel { text-align:center; }
+.exophase-card { display:grid; justify-items:center; gap:1rem; color:var(--muted);max-width:100%; margin-top:1.25rem; }
+.exophase-card img { max-width:100%;height:auto;border:1px solid var(--line);border-radius:6px; }
+.stream-launch { text-align:center; text-decoration:none; display:grid;justify-items:center;gap:1rem;padding:2.5rem 1rem; }
+.stream-launch p { margin:0; }
+.play-icon { background:linear-gradient(135deg,#7866BA,#9D00FF); }
+.card-brand { font-weight:900;letter-spacing:.14em;color:#e6d7ff; }
+.digital-card-page { background: linear-gradient(#080D1980,#080D19e6),url("images/voydwolf-bridge.webp") center/cover fixed; }
+.digital-card { width:min(100%, 660px);background:#080D19e8; }
+.digital-card-logo { width:124px;height:auto; }
+.page-main { padding-top:clamp(2.5rem,6vw,5rem); }
+a:focus-visible,button:focus-visible { outline:2px solid #d5baff;outline-offset:4px; }
+@media(max-width:1050px) {
+  .menu-toggle { display:inline-block; }
+  .site-nav { display:none;position:absolute;left:1rem;right:1rem;top:calc(100% + .5rem);flex-direction:column;align-items:stretch;padding:.8rem;background:#080D19;border:1px solid var(--line);border-radius:8px;max-height:70vh;overflow:auto; }
+  .site-nav.open { display:flex; }
+  .site-nav a { text-align:center;padding:.8rem; }
+}
+@media(max-width:760px) {
+  .quick-deck { grid-template-columns:repeat(2,minmax(0,1fr));padding-inline:1rem; }
+  .hero-section { min-height: 570px;background-position:center bottom; padding: 2.8rem 1rem 8rem; }
+  .hero-copy p:not(.eyebrow) { font-size:.94rem; }
+  .hero-copy h1 { font-size:clamp(2.3rem,9vw,4rem); }
+  .hero-copy .hero-motto { font-size:.7rem; }
+}
+@media(max-width:560px) {
+  .hero-copy .button-row { gap:.5rem; }
+  .hero-copy .btn { width:auto;flex:1; min-width:120px; }
+  .quick-deck a { padding:.8rem; }
+  .digital-card-page { padding:1rem; }
+  .digital-card { padding:1.25rem; }
+}
+@media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } *,*::before,*::after { transition:none!important;animation:none!important; } }
