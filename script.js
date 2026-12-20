@@ -280,29 +280,9 @@ window.generateStreamPackage = generateStreamPackage;
 window.clearStreamTool = clearStreamTool;
 window.copyTextFromElement = copyTextFromElement;
 
-
-
-// Add the exact public profile URL and generated image URL from Exophase here.
-// No guessed gamer identity or demo statistics.
-const exophase = { profileUrl: "", cardImageUrl: "" };
-document.querySelectorAll("[data-exophase-card]").forEach(container => {
-  if (!exophase.profileUrl) {
-    container.textContent = "Gamer card setup pending.";
-    return;
-  }
-  const link = document.createElement("a");
-  link.href = exophase.profileUrl;
-  link.target = "_blank";
-  link.rel = "noopener noreferrer";
-  link.className = "btn btn-secondary";
-  link.textContent = "View full Exophase profile";
-  if (exophase.cardImageUrl) {
-    const image = document.createElement("img");
-    image.src = exophase.cardImageUrl;
-    image.alt = "Jamesw212 gaming achievements and recent activity";
-    image.loading = "lazy";
-    image.addEventListener("error", () => image.remove());
-    container.appendChild(image);
-  }
-  container.appendChild(link);
+// Keep the direct profile link available even if the external card fails to load.
+document.querySelectorAll(".exophase-image-link img").forEach(image => {
+  const hideBrokenCard = () => { image.closest("a").hidden = true; };
+  image.addEventListener("error", hideBrokenCard);
+  if (image.complete && !image.naturalWidth) hideBrokenCard();
 });

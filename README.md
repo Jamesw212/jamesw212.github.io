@@ -10,10 +10,10 @@ GitHub Pages website at https://jamesw212.github.io.
 - neon_clock.html: legacy neon clock (unchanged)
 
 ## Gamer card setup
-In script.js, set exophase.profileUrl to the confirmed public Exophase profile URL and exophase.cardImageUrl to the site's generated gamer card image URL. The homepage and digital card share this setting. No private account credentials or API keys are needed. Until configured, both pages show a setup-pending message.
+The homepage and digital card embed Jamesw212’s public Exophase gamer card at https://card.exophase.com/2/0/32341.png?1797791182 and link to https://www.exophase.com/user/jamesw212/. Exophase serves the image; no private credentials or API keys are needed.
 
 ## Brand assets
-The bridge image and compass emblem are from James's saved artwork; the monochrome compass is styled with a purple glow. Replace images/voydwolf-compass.webp with the approved full-color version and remove the monochrome CSS filter when ready.
+The bridge image and both full-color wolf-compass logos are James’s supplied artwork. The original artwork is optimized for web delivery, with PNG icon variants.
 
 ## Before publishing
-Confirm the Exophase URLs, check desktop/mobile navigation and the live embeds on the actual GitHub Pages domain.
+Check desktop/mobile navigation and the live embeds on the actual GitHub Pages domain after publishing.

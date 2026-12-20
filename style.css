@@ -712,10 +712,10 @@ body {
 }
 .brand { flex-shrink: 0; }
 .brand-mark,.compass-mark,.digital-card-logo {
-  filter: invert(1) drop-shadow(0 0 8px #a020f0);
-  mix-blend-mode: screen;
-  border-radius: 0;
-  box-shadow: none;
+  filter: none;
+  mix-blend-mode: normal;
+  border-radius: 50%;
+  box-shadow: 0 0 15px #a020f070;
   object-fit: contain;
 }
 .brand-text { text-transform: uppercase;font-size: 1rem;letter-spacing: .09em; }
@@ -784,3 +784,25 @@ a:focus-visible,button:focus-visible { outline:2px solid #d5baff;outline-offset:
   .digital-card { padding:1.25rem; }
 }
 @media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } *,*::before,*::after { transition:none!important;animation:none!important; } }
+
+
+/* Final brand assets and live gamer card */
+.hero-section { min-height: 0; padding: clamp(2.5rem,5vw,5rem) clamp(1rem,5vw,5rem) clamp(7rem,12vw,11rem); }
+.hero-inner { width: min(100%,1190px); display:grid; grid-template-columns:minmax(0,420px) minmax(0,1fr); gap: clamp(1.5rem,5vw,5rem); align-items:center; }
+.hero-brand-art { width: 100%; border:1px solid #9d00ff80; border-radius:12px; box-shadow: 0 0 40px #9d00ff40; }
+.hero-copy { text-align:left; }
+.hero-copy h1 { font-size: clamp(2.6rem,5.2vw,5.6rem); }
+.hero-copy p:not(.eyebrow) { margin:.65rem 0 0; }
+.hero-copy .button-row { justify-content:flex-start; }
+.digital-card-logo { border-radius: 16px; }
+.exophase-image-link { display:block; width: min(100%,650px); }
+.exophase-image-link[hidden] { display:none; }
+.exophase-card img { width:100%; height:auto; }
+@media(max-width:760px) {
+  .hero-section { padding:2rem 1rem 7rem; }
+  .hero-inner { grid-template-columns:minmax(0,1fr); justify-items:center; gap:1.5rem; }
+  .hero-brand-art { width:min(100%,320px); }
+  .hero-copy { text-align:center; }
+  .hero-copy p:not(.eyebrow) { margin:.65rem auto 0; }
+  .hero-copy .button-row { justify-content:center; }
+}
