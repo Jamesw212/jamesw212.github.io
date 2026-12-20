@@ -9,6 +9,7 @@
   <link rel="icon" type="image/png" href="images/voydwolf-favicon.png" />
   <link rel="apple-touch-icon" href="images/voydwolf-icon.png" />
   <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="live.css" />
 </head>
 
 <body>
@@ -32,35 +33,70 @@
   </nav>
 </header>
 
-  <main class="page-main">
-    <section class="section">
+  <main class="page-main stream-page">
+    <section aria-labelledby="stream-title">
       <div class="section-heading centered-heading">
-        <p class="eyebrow">Live Stream</p>
-        <h1>Watch Jamesw212 Live</h1>
-        <p>If I’m live, the stream should show below. If not, check out the latest videos and past streams.</p>
+        <p class="eyebrow">VoydWolf Crew · Streaming deck</p>
+        <h1 id="stream-title">Watch Jamesw212 Live</h1>
+        <p>Choose your platform and join the crew in chat.</p>
+      </div>
+      <div class="stream-control" role="group" aria-label="Streaming platform">
+        <button type="button" class="platform-choice" data-platform="twitch" aria-pressed="true">Twitch</button>
+        <button type="button" class="platform-choice" data-platform="youtube" aria-pressed="false">YouTube</button>
       </div>
 
- <div class="live-layout">
-  <div class="video-frame glow-card live-video">
-    <iframe
-      src="https://player.twitch.tv/?channel=jamesw1212&parent=jamesw212.github.io"
-      title="Jamesw212 Twitch live stream"
-      allowfullscreen>
-    </iframe>
-  </div>
+      <div class="stream-deck">
+        <div class="stream-column">
+          <div class="stream-heading">
+            <h2 id="player-title">Twitch stream</h2>
+            <a id="stream-direct" href="https://www.twitch.tv/jamesw1212" target="_blank" rel="noopener noreferrer">Open on Twitch ↗</a>
+          </div>
+          <div class="video-frame glow-card live-video">
+            <iframe id="stream-player" src="https://player.twitch.tv/?channel=jamesw1212&amp;parent=jamesw212.github.io&amp;autoplay=false" title="Jamesw212 Twitch stream" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+          </div>
+          <p id="stream-status" class="stream-status" role="status">Watch live when James is broadcasting on Twitch.</p>
+        </div>
+        <div class="stream-column">
+          <div class="stream-heading">
+            <h2 id="chat-title">Twitch chat</h2>
+            <a id="chat-direct" href="https://www.twitch.tv/jamesw1212/chat" target="_blank" rel="noopener noreferrer">Open chat ↗</a>
+          </div>
+          <div class="video-frame glow-card stream-chat-frame">
+            <iframe id="stream-chat" src="https://www.twitch.tv/embed/jamesw1212/chat?parent=jamesw212.github.io&amp;darkpopout" title="Jamesw212 Twitch chat"></iframe>
+            <div id="chat-placeholder" class="chat-placeholder" hidden>
+              <strong>YouTube chat</strong>
+              <p>Chat opens here when a YouTube livestream is loaded. For mobile chat, open the stream in YouTube.</p>
+              <a class="btn btn-secondary" href="https://www.youtube.com/@jamesw212gaming/live" target="_blank" rel="noopener noreferrer">Open YouTube Live</a>
+            </div>
+          </div>
+        </div>
+      </div>
 
-  <div class="video-frame glow-card live-chat">
-    <iframe
-      src="https://www.twitch.tv/embed/jamesw1212/chat?parent=jamesw212.github.io"
-      title="Jamesw212 Twitch chat">
-    </iframe>
-  </div>
-</div>
-      <div class="section-actions"><a class="btn btn-primary" href="https://www.twitch.tv/jamesw1212" target="_blank" rel="noopener">Open Twitch directly</a></div>
+      <details class="stream-link-panel panel" id="youtube-tools" hidden>
+        <summary>Load a specific YouTube livestream</summary>
+        <p>If your stream has just started, paste its YouTube watch link here to load the video and matching chat immediately.</p>
+        <form id="youtube-form" class="stream-link-form">
+          <label for="youtube-url">YouTube livestream link or video ID</label>
+          <div class="stream-input-row">
+            <input id="youtube-url" name="youtube-url" type="text" placeholder="https://www.youtube.com/watch?v=…" autocomplete="off" required>
+            <button class="btn btn-primary" type="submit">Load stream</button>
+            <button class="btn btn-secondary" id="youtube-auto" type="button">Use detected stream</button>
+          </div>
+          <p id="youtube-error" class="stream-input-error" role="alert" hidden></p>
+        </form>
+      </details>
+
+      <div class="section-actions stream-footer">
+        <a class="btn btn-secondary" href="latest.html">Latest video</a>
+        <a class="btn btn-secondary" href="https://www.twitch.tv/jamesw1212" target="_blank" rel="noopener">Twitch channel</a>
+        <a class="btn btn-secondary" href="https://www.youtube.com/@jamesw212gaming/live" target="_blank" rel="noopener">YouTube Live</a>
+      </div>
+      <noscript><p class="center-note">Enable JavaScript to switch players, or use the direct channel links above.</p></noscript>
     </section>
   </main>
 
   <script src="script.js"></script>
+  <script src="live.js"></script>
 </body>
 </html>
 
