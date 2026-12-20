@@ -25,7 +25,8 @@ const brandPhrases = [
   "Late Night with the Pack",
   "Single Dad Gamer Mode",
   "Spacewolf Adventures",
-  "Good Vibes and Gaming Chaos"
+  "Good Vibes and Gaming Chaos",
+  "No Fixed Port, No Final Frontier"
 ];
 
 const titleBanks = {
@@ -188,7 +189,7 @@ function generateDescription(game, goal, vibe) {
     random: "Expect gaming, laughs, progress, and good vibes with the pack."
   };
 
-  return `Welcome to Jamesw212 Gaming!
+  return `Welcome to VoydWolf Crew — Jamesw212 Gaming!
 
 Tonight we’re playing ${game}. ${goalText}
 
@@ -206,6 +207,7 @@ function generateHashtags(game) {
 
   const brandTags = [
     "#Jamesw212Gaming",
+    "#VoydWolfCrew",
     "#DadByDayGamerByNight",
     "#Spacewolf",
     "#GamingCommunity"
@@ -277,3 +279,10 @@ function clearStreamTool() {
 window.generateStreamPackage = generateStreamPackage;
 window.clearStreamTool = clearStreamTool;
 window.copyTextFromElement = copyTextFromElement;
+
+// Keep the direct profile link available even if the external card fails to load.
+document.querySelectorAll(".exophase-image-link img").forEach(image => {
+  const hideBrokenCard = () => { image.closest("a").hidden = true; };
+  image.addEventListener("error", hideBrokenCard);
+  if (image.complete && !image.naturalWidth) hideBrokenCard();
+});
