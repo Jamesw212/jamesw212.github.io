@@ -61,11 +61,11 @@
       setText("player-title", "Twitch stream");
       setText("chat-title", "Twitch chat");
       player.title = "Jamesw212 Twitch stream"; chat.title = "Jamesw212 Twitch chat";
-      setSrc(player, "https://player.twitch.tv/?channel=jamesw1212&parent=" + encodeURIComponent(domain) + "&autoplay=false");
-      setSrc(chat, "https://www.twitch.tv/embed/jamesw1212/chat?parent=" + encodeURIComponent(domain) + "&darkpopout");
+      setSrc(player, "https://player.twitch.tv/?channel=voydwolfcrew&parent=" + encodeURIComponent(domain) + "&autoplay=false");
+      setSrc(chat, "https://www.twitch.tv/embed/voydwolfcrew/chat?parent=" + encodeURIComponent(domain) + "&darkpopout");
       chat.hidden = false; placeholder.hidden = true;
-      setLink("stream-direct", "https://www.twitch.tv/jamesw1212", "Open on Twitch ↗");
-      setLink("chat-direct", "https://www.twitch.tv/jamesw1212/chat", "Open chat ↗");
+      setLink("stream-direct", "https://www.twitch.tv/voydwolfcrew", "Open on Twitch ↗");
+      setLink("chat-direct", "https://www.twitch.tv/voydwolfcrew/chat", "Open chat ↗");
       setText("stream-status", "Watch live when James is broadcasting on Twitch.");
     } else {
       setText("player-title", id ? "YouTube livestream" : "YouTube · latest uploads");
