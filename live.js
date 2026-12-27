@@ -1,6 +1,6 @@
 (() => {
   "use strict";
-  const YOUTUBE_CHANNEL = "https://www.youtube.com/@jamesw212gaming/live";
+  const YOUTUBE_CHANNEL = "https://www.youtube.com/@VoydWolfCrew/live";
   const UPLOADS = "https://www.youtube.com/embed/videoseries?list=UUdJIZgpT6ZMUjU2GsbmGRuw";
   const DATA = "https://raw.githubusercontent.com/Jamesw212/jamesw212.github.io/main/youtube-live.json";
   const domain = location.hostname || "jamesw212.github.io";
