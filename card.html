@@ -1,63 +1,110 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-  <title>VoydWolf Crew | Digital Gamer Card</title>
-
-  <link rel="icon" type="image/png" href="images/voydwolf-favicon.png" />
-  <link rel="apple-touch-icon" href="images/voydwolf-icon.png" />
-  <link rel="stylesheet" href="style.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VoydWolf Crew | All My Links</title>
+  <meta name="description" content="Find VoydWolf Crew on Twitch, YouTube, Facebook and TikTok. Watch streams, gaming clips and more from Jamesw212.">
+  <meta name="theme-color" content="#080D19">
+  <meta property="og:title" content="VoydWolf Crew | All My Links">
+  <meta property="og:description" content="Dad by day. Gamer by night. Find all my gaming channels in one place.">
+  <meta property="og:url" content="https://jamesw212.github.io/card.html">
+  <meta property="og:image" content="https://jamesw212.github.io/images/voydwolf-logo.webp">
+  <link rel="icon" type="image/png" href="images/voydwolf-favicon.png">
+  <link rel="apple-touch-icon" href="images/voydwolf-icon.png">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .digital-card-page.hub-page { display:block; min-height:100vh; min-height:100svh; padding:clamp(20px,5vw,44px) 14px; background:linear-gradient(180deg,#080d19b8,#080d19f5 78%),url("images/voydwolf-bridge.webp") center top/cover fixed; }
+    .hub { width:min(100%,540px); margin:0 auto; padding:clamp(18px,5vw,30px); background:linear-gradient(155deg,#19112deF,#0b101eeF 62%); border:1px solid #7866ba80; border-radius:20px; box-shadow:0 0 50px #9d00ff21,0 20px 55px #03040bb0; }
+    .hub header { text-align:center; margin-bottom:24px; }
+    .hub .digital-card-logo { width:100px; height:100px; margin:0 auto 15px; object-fit:contain; border:1px solid #b78aff80; border-radius:50%; background:#0e0d20; box-shadow:0 0 30px #9d00ff50; }
+    .hub h1 { margin:0; font-size:clamp(25px,6.5vw,34px); line-height:1.12; letter-spacing:.065em; color:#f8f2ff; }
+    .hub .handle { margin:8px 0 0; font-size:.9rem; font-weight:700; color:#c9adff; }
+    .hub .hub-intro { margin:12px auto 0; line-height:1.5; color:#f2eaff; font-size:1rem; }
+    .hub .motto { color:#acb8d7; margin:6px 0 0; font-size:.76rem; letter-spacing:.1em; text-transform:uppercase; }
+    .hub-group { margin:20px 0 0; }
+    .hub h2 { font-size:.76rem; line-height:1.3; letter-spacing:.14em; text-transform:uppercase; color:#cbb7ff; margin:0 0 9px 2px; }
+    .hub-links { display:grid; gap:9px; }
+    .hub-link { display:grid; grid-template-columns:42px minmax(0,1fr) 14px; align-items:center; gap:12px; min-height:66px; padding:10px 13px; text-decoration:none; border:1px solid #7866ba58; border-radius:11px; color:#f7f3ff; background:#1b1631; transition:background .18s,border-color .18s,transform .18s; }
+    .hub-link.featured { background:linear-gradient(110deg,#482477,#261844); border-color:#a970ff9c; }
+    .hub-link:hover,.hub-link:focus-visible { transform:translateY(-1px); border-color:var(--accent); background:#30204c; }
+    .hub-icon { display:grid; place-items:center; width:42px; height:42px; border-radius:8px; background:#080d19ac; color:var(--accent); font-size:1.5rem; font-weight:900; }
+    .hub-link-copy { display:grid; gap:4px; }
+    .hub-link-copy strong { font-size:1rem; line-height:1.25; }
+    .hub-link-copy small { font-size:.78rem; color:#c5bed7; line-height:1.3; overflow-wrap:anywhere; }
+    .hub-arrow { color:#bda4e8; font-size:1.5rem; text-align:right; line-height:1; }
+    .hub .profile-preview { margin-top:13px; display:block; }
+    .hub .profile-preview img { width:100%; height:auto; border-radius:9px; border:1px solid #7866ba58; }
+    .hub footer { color:#aab4d1; font-size:.78rem; text-align:center; border-top:1px solid #7866ba35; padding-top:15px; margin-top:22px; }
+    .hub footer p { margin:0; }
+    @media(max-width:370px) { .hub { padding:16px; } .hub-link { grid-template-columns:36px minmax(0,1fr) 10px; gap:9px; padding:10px; } .hub-icon { width:36px; height:36px; } }
+  </style>
 </head>
-
 <body>
-  <main class="digital-card-page">
-    <section class="digital-card glow-card">
-      <img class="digital-card-logo" src="images/voydwolf-compass.webp" alt="VoydWolf Crew compass emblem">
-
-      <p class="eyebrow">Jamesw212 Gaming</p>
-      <p class="card-brand">VOYDWOLF CREW</p>
-      <h1>Dad by Day.<br><span>Gamer by Night.</span></h1>
-
-      <p class="digital-card-subtitle">
-        Streamer • Gamer • Content Creator
-      </p>
-
-      <p>
-        Survival crafting, FPS chaos, sandbox builds, and space exploration.
-        No Fixed Port. No Final Frontier.
-      </p>
-
-      <div class="exophase-card">
-          <a class="exophase-image-link" href="https://www.exophase.com/user/jamesw212/" target="_blank" rel="noopener noreferrer">
-            <img src="https://card.exophase.com/2/0/32341.png?1797791182" alt="Jamesw212 Exophase gamer card: gaming activity and achievements" loading="lazy" referrerpolicy="no-referrer">
-          </a>
-          <a class="btn btn-secondary" href="https://www.exophase.com/user/jamesw212/" target="_blank" rel="noopener noreferrer">View full Exophase profile</a>
+  <main class="digital-card-page hub-page">
+    <article class="hub" aria-label="VoydWolf Crew social links">
+      <header>
+        <img class="digital-card-logo" src="images/voydwolf-compass.webp" alt="VoydWolf Crew compass emblem" width="100" height="100">
+        <h1>VOYDWOLF CREW</h1>
+        <p class="handle">Jamesw212 Gaming</p>
+        <p class="hub-intro">Dad by day. Gamer by night.</p>
+        <p class="motto">No Fixed Port. No Final Frontier.</p>
+      </header>
+      <section class="hub-group" aria-labelledby="social-heading">
+        <h2 id="social-heading">Follow me</h2>
+        <div class="hub-links">
+        <a class="hub-link featured" href="https://www.twitch.tv/voydwolfcrew" target="_blank" rel="noopener noreferrer" style="--accent:#a970ff">
+          <span class="hub-icon" aria-hidden="true">▣</span>
+          <span class="hub-link-copy"><strong>Twitch</strong><small>@voydwolfcrew · Live streams</small></span>
+          <span class="hub-arrow" aria-hidden="true">›</span>
+        </a>
+        <a class="hub-link " href="https://www.youtube.com/@VoydWolfCrew" target="_blank" rel="noopener noreferrer" style="--accent:#ff555f">
+          <span class="hub-icon" aria-hidden="true">▶</span>
+          <span class="hub-link-copy"><strong>YouTube</strong><small>@VoydWolfCrew · Videos & replays</small></span>
+          <span class="hub-arrow" aria-hidden="true">›</span>
+        </a>
+        <a class="hub-link " href="https://www.facebook.com/VoydWolfCrew/" target="_blank" rel="noopener noreferrer" style="--accent:#5e9dff">
+          <span class="hub-icon" aria-hidden="true">f</span>
+          <span class="hub-link-copy"><strong>Facebook Gaming</strong><small>VoydWolf Crew · Follow the pack</small></span>
+          <span class="hub-arrow" aria-hidden="true">›</span>
+        </a>
+        <a class="hub-link " href="https://www.tiktok.com/@voydwolfcrew" target="_blank" rel="noopener noreferrer" style="--accent:#38ddd9">
+          <span class="hub-icon" aria-hidden="true">♪</span>
+          <span class="hub-link-copy"><strong>TikTok</strong><small>@voydwolfcrew · Gaming clips</small></span>
+          <span class="hub-arrow" aria-hidden="true">›</span>
+        </a>
         </div>
-      <div class="digital-card-buttons">
-        <a class="btn btn-primary" href="https://www.twitch.tv/voydwolfcrew" target="_blank" rel="noopener">
-          Watch Live
+      </section>
+      <section class="hub-group" aria-labelledby="explore-heading">
+        <h2 id="explore-heading">Explore VoydWolf Crew</h2>
+        <div class="hub-links">
+        <a class="hub-link " href="live.html" style="--accent:#bd9aff">
+          <span class="hub-icon" aria-hidden="true">◉</span>
+          <span class="hub-link-copy"><strong>Live Stream & Chat</strong><small>Watch Twitch or YouTube on the stream deck</small></span>
+          <span class="hub-arrow" aria-hidden="true">›</span>
         </a>
-
-        <a class="btn btn-secondary" href="https://youtube.com/@VoydWolfCrew" target="_blank" rel="noopener">
-          YouTube Channel
+        <a class="hub-link " href="latest.html" style="--accent:#bd9aff">
+          <span class="hub-icon" aria-hidden="true">▶</span>
+          <span class="hub-link-copy"><strong>Latest Video</strong><small>Catch the latest upload</small></span>
+          <span class="hub-arrow" aria-hidden="true">›</span>
         </a>
-
-        <a class="btn btn-secondary" href="https://www.facebook.com/VoydWolfCrew/" target="_blank" rel="noopener noreferrer">Follow on Facebook</a>
-        <a class="btn btn-secondary" href="https://www.tiktok.com/@voydwolfcrew" target="_blank" rel="noopener noreferrer">Follow on TikTok</a>
-
-        <a class="btn btn-secondary" href="latest.html">
-          Latest Video
+        <a class="hub-link " href="https://www.exophase.com/user/jamesw212/" target="_blank" rel="noopener noreferrer" style="--accent:#bd9aff">
+          <span class="hub-icon" aria-hidden="true">★</span>
+          <span class="hub-link-copy"><strong>Gamer Profile</strong><small>Achievements & gaming activity on Exophase</small></span>
+          <span class="hub-arrow" aria-hidden="true">›</span>
         </a>
-
-        <a class="btn btn-secondary" href="index.html">
-          Visit Website
+        <a class="hub-link " href="index.html" style="--accent:#bd9aff">
+          <span class="hub-icon" aria-hidden="true">↗</span>
+          <span class="hub-link-copy"><strong>Full Website</strong><small>Explore VoydWolf Crew</small></span>
+          <span class="hub-arrow" aria-hidden="true">›</span>
         </a>
-      </div>
-    </section>
+        </div>
+        <a class="profile-preview" href="https://www.exophase.com/user/jamesw212/" target="_blank" rel="noopener noreferrer">
+          <img src="https://card.exophase.com/2/0/32341.png?1797791182" alt="Jamesw212 Exophase achievements and gaming activity" loading="lazy" referrerpolicy="no-referrer">
+        </a>
+      </section>
+      <footer><p>Survival crafting · FPS · Sandbox · Space exploration</p></footer>
+    </article>
   </main>
-  <script src="script.js"></script>
 </body>
 </html>
-
